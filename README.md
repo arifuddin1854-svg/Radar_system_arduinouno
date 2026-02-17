@@ -69,6 +69,3 @@ Add Bluetooth/WiFi monitoring
 Store detection logs
 
 Web-based radar dashboard
-
-👨‍💻 Author: Syed Aman
-AIML | AWS | Cloud | Cybersecurity
